@@ -1,3 +1,6 @@
+Create a Custom Related to show data of Lead -> Properties -> Lead  (where -> is related to)
+
+
 `prop_details = zoho.crm.getRelatedRecords("Properties1","Leads",Lead_ID); ` <br>
 `responseXML = ""; ` <br>
 `rowVal = 0;` <br>

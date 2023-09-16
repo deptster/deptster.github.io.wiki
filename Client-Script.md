@@ -13,3 +13,6 @@ Fetch Records from different module and set values in various fields: <br>
 
 Syntax to traverse maps: <br>
 collection_Variable_Name.field_API_Name
+
+Disable fields code:
+ZDK.Page.getField("Cust_Grp_ID").setReadOnly(true);

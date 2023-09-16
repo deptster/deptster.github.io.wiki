@@ -16,3 +16,6 @@ collection_Variable_Name.field_API_Name
 
 Disable fields code: <br>
 `ZDK.Page.getField("Cust_Grp_ID").setReadOnly(true);`
+
+Setting a field mandatory based on conditions: <br>
+`ZDK.Page.getField('Whatsapp_Number').setMandatory(true);`

@@ -34,3 +34,6 @@ Create a Custom Related to show data of Lead -> Properties -> Lead  (where -> is
 `	responseXML = responseXML + "<error><message>No related records found.</message></error>"; ` <br>
 `} ` <br>
 `return responseXML;`
+
+Add link in the related list: <br>
+`responseXML = responseXML + "<row cnt='" + rowVal + "'><FL val='No'>" + count + "</FL><FL val='Property Name'>" + prop_name + "</FL><FL val='Property Owner' link='true' url='https://crm.zoho.com/crm/org763988065/tab/Leads/"+ related_list.get("Lead_ID") +"'>" + lead_name + "</FL><FL val='Lead Status'>" + lead_status + "</FL><FL val='Priority'>" + lead_pro + "</FL><FL val='Company'>" + lead_com + "</FL><FL val='Property Type'>" + prop_type + "</FL><FL val='Property States'>" + prop_states + "</FL><FL val='Lead Mobile'>" + lead_mob + "</FL><FL val='Lead Phone'>" + lead_pho + "</FL><FL val='Other Phone'>" + lead_opho + "</FL><FL val='Home Phone'>" + lead_hpho + "</FL><FL val='Email'>" + lead_mail + "</FL></row>";`

@@ -1,4 +1,5 @@
-### Create a Custom Related to show data of Lead -> Properties -> Lead  (where '->' symbol is related to)
+### Create a Custom Related 
+The objective is to show data of Lead -> Properties -> Lead  (where '->' symbol is related to)
 
 
 `prop_details = zoho.crm.getRelatedRecords("Properties1","Leads",Lead_ID); ` <br>

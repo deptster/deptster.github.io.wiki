@@ -1,1 +1,7 @@
-Zoho
+## Zoho
+* [Client Script](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-Client-Script)
+* [Create a Custom Related](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-Custom-Related-List#create-a-custom-related)
+* [Add links in the related list:](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-Custom-Related-List#add-link-in-the-related-list)
+* [If Null](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-General-Functions#if-null)
+## Java Script
+* [Enable copy-paste in web browser](https://github.com/deptster/deptster.github.io/wiki/JS-%E2%80%90-Helpful-Codes#to-enable-copy-paste-in-web-browser)

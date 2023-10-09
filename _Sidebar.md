@@ -6,3 +6,6 @@
 
 **Java Script**
 - [Enable copy-paste in web browser](https://github.com/deptster/deptster.github.io/wiki/JS-%E2%80%90-Helpful-Codes#to-enable-copy-paste-in-web-browser)
+
+**Useful APIs**
+- [GSTIN Verification API](https://github.com/deptster/deptster.github.io/wiki/GSTIN-Verification-API)

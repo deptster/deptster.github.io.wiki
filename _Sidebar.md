@@ -8,5 +8,8 @@
 - [Enable copy-paste in web browser](https://github.com/deptster/deptster.github.io/wiki/JS-%E2%80%90-Helpful-Codes#to-enable-copy-paste-in-web-browser)
 - [Flaws Of JS](https://github.com/deptster/deptster.github.io/wiki/Flaws-of-Javascript)
 
+**AWS**
+- [Default Usernames](https://github.com/deptster/deptster.github.io/wiki/AWS-Default-Usernames)
+
 **Useful APIs**
 - [GSTIN Verification API](https://github.com/deptster/deptster.github.io/wiki/GSTIN-Verification-API)

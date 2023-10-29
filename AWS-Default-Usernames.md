@@ -1,4 +1,4 @@
-### The default username for the AMI that you just used to launch your instance:
+**The default usernames for the AMI that you just used to launch your instance:**
 
 <table><thead>
                 <tr>

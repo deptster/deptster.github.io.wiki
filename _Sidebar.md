@@ -5,6 +5,7 @@
 - [If Null](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-General-Functions#if-null)
 - [To List](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-General-Functions#to-list)
 - [crmAPIRequest](https://github.com/deptster/deptster.github.io/wiki/crmAPIRequest)
+- [Creator Widget Codes](https://github.com/deptster/deptster.github.io/wiki/Widget-Codes)
 
 **Java Script**
 - [Enable copy-paste in web browser](https://github.com/deptster/deptster.github.io/wiki/JS-%E2%80%90-Helpful-Codes#to-enable-copy-paste-in-web-browser)

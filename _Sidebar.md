@@ -11,6 +11,7 @@
 **Java Script**
 - [Enable copy-paste in web browser](https://github.com/deptster/deptster.github.io/wiki/JS-%E2%80%90-Helpful-Codes#to-enable-copy-paste-in-web-browser)
 - [Flaws Of JS](https://github.com/deptster/deptster.github.io/wiki/Flaws-of-Javascript)
+- [Convert JSON into a Map](https://github.com/deptster/deptster.github.io/wiki/JS-%E2%80%90-Helpful-Codes#convert-json-into-a-map-in-js)
 
 **AWS**
 - [Default Usernames](https://github.com/deptster/deptster.github.io/wiki/AWS-Default-Usernames)

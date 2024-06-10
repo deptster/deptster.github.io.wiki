@@ -1,4 +1,4 @@
-### Code to get the Active Users based on Role Name
+### Get the Active Users based on Role Name in Zoho CRM
 
 ```
 roleName = "'Role Name'";
@@ -12,4 +12,20 @@ response = invokeurl
 	connection:"userconn"
 ];
 info response;
+```
+
+### Generate a Dynamic list in Zoho CRM
+```
+calc = 5;
+v_GeneratedList = leftpad(" ", calc).replaceAll(" ",",");
+l_GeneratedList = v_GeneratedList.toList();
+loopList = List();
+for each index v_Index in l_GeneratedList
+{
+	if(v_Index>0)
+	{
+		loopList.add(v_Index);
+	}
+}
+info loopList;
 ```

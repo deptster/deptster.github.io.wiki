@@ -29,3 +29,9 @@ for each index v_Index in l_GeneratedList
 }
 info loopList;
 ```
+
+### Get Current Date Time and put it in a date time field
+```
+dateValue = zoho.currenttime;
+info toString(dateValue, "yyyy-MM-dd'T'hh:mm:ss+05:30", "IST");
+```

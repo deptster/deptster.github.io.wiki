@@ -10,3 +10,10 @@ products  =  "ZohoCreator/ZohoCRM";
 productList  =  products.toList("/");
 info productList; // Returns ZohoCreator,ZohoCRM
 ```
+
+### Date Time Field Format
+2018-03-28T11:34:40+05:30
+toString() => yyy-MM-ddTHH:mm:ss+05:30
++05:30 is for IST
+
+Source: https://www.zoho.com/deluge/help/functions/common/tostring.html

@@ -9,6 +9,7 @@
 - [Get list of Active Users based on Role Name](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-Helpful-Code-Snippets#code-to-get-the-active-users-based-on-role-name)
 - [Generate a Dynamic list in Zoho CRM](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-Helpful-Code-Snippets#generate-a-dynamic-list-in-zoho-crm)
 - [Get Current Date Time and put in date time field](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-Helpful-Code-Snippets#get-current-date-time-and-put-it-in-a-date-time-field)
+- [Date Time Format] (https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-General#date-time-field-format)
 
 **Java Script**
 - [Enable copy-paste in web browser](https://github.com/deptster/deptster.github.io/wiki/JS-%E2%80%90-Helpful-Codes#to-enable-copy-paste-in-web-browser)

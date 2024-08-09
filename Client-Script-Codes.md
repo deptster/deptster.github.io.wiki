@@ -1,5 +1,6 @@
 ### Phone Number Validation in Loop
 
+```
 //Creating an Array of Field Values:
 var val = [];
 val[1] = ZDK.Page.getField("NO1"); 
@@ -40,3 +41,4 @@ for (var i = 1; i < 25; i++) {
 if (errorCount != 0) {
   return false;
 }
+```

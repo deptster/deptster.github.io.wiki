@@ -1,7 +1,7 @@
 Welcome to the deptster.github.io wiki!
 
 **Zoho**
-- [Multiple Phone No Field Validation in a Loop(https://github.com/deptster/deptster.github.io/wiki/Client-Script-Codes#phone-number-validation-in-loop)
+- [Multiple Phone No Field Validation in a Loop](https://github.com/deptster/deptster.github.io/wiki/Client-Script-Codes#phone-number-validation-in-loop)
 - [Create a Custom Related List](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-Custom-Related-List#create-a-custom-related)
 - [Add links in the related list:](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-Custom-Related-List#add-link-in-the-related-list)
 - [If Null](https://github.com/deptster/deptster.github.io/wiki/Zoho-%E2%80%90-General#if-null)

@@ -1,6 +1,7 @@
 ### To enable copy-paste in web browser
 
-```function dontTreadOnMe(e) {
+```
+function dontTreadOnMe(e) {
 e. stoplmmediatepropagation ( )
 }
 document.addEventListener (
